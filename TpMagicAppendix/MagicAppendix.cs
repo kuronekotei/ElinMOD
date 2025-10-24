@@ -20,7 +20,7 @@ namespace TpMagicAppendix
 
 		[HarmonyPrefix, HarmonyPatch(typeof(Act), nameof(Act.Perform), new Type[] { })]
 		public static bool Perform(Act __instance, ref bool __result) {
-			if (__instance.id < 222220000) {
+			if (__instance.id < 222220000 || __instance.id > 222229999) {
 				return true;
 			}
 			__result = true;
