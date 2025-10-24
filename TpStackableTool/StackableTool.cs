@@ -14,7 +14,7 @@ using UnityEngine;
 
 using static InvOwner;
 
-namespace TpStackableTool
+namespace TpStackableTool;
 {
 	[HarmonyPatch]
 	public class StackableTool
