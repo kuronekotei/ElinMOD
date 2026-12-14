@@ -17,6 +17,9 @@ namespace TpLoytelMart
 	{
 		[HarmonyPrefix, HarmonyPatch(typeof(Trait), nameof(Trait.OnBarter))]
 		public static void OnBarterPrefix(Trait __instance) {
+			if (__instance.ShopType != ShopType.LoytelMart) {
+				return; //	LoytelMartでなければ処理終了
+			}
 			__instance.owner.isRestocking = false;
 		}
 
