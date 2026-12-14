@@ -33,7 +33,7 @@ namespace TpMagicIndex
 					case "eleAcid":
 					case "eleCut":
 					case "eleImpact":
-					//case "eleVoid":
+					case "eleVoid":
 						DomainRewrite(ele);
 						break;
 					case "puddle_":
@@ -53,15 +53,7 @@ namespace TpMagicIndex
 					case "puddle_Acid":
 					case "puddle_Cut":
 					case "puddle_Impact":
-					//case "ball_Void":
-					//case "breathe_Void":
-					//case "bolt_Void":
-					//case "hand_Void":
-					//case "arrow_Void":
-					//case "funnel_Void":
-					//case "miasma_Void":
-					//case "weapon_Void":
-					//case "puddle_Void":
+					case "puddle_Void":
 						SetChance(ele, 20);
 						AddBook(ele);
 						break;
@@ -105,14 +97,23 @@ namespace TpMagicIndex
 					case "SpSummonTako":
 					case "SpSummonShubKid":
 					case "SpSummonTidalWave":
+					case "SpBrightnessOfLife":
+					case "SpFear":
+					case "SpMassFear":
+					case "SpTransmuteBat":
+					case "SpTransmuteMimic":
+					case "SpTransmuteShadow":
+					case "SpTransmuteHuman":
+					case "SpSummonUndead":
+					case "SpSummonImotoroid":
 						AddBook(ele);
 						break;
 				}
 			}
-
+			
 		}
 		public static void DomainRewrite(SourceElement.Row ele) {
-			string[] domainSpell = { "arrow", "hand", "bolt", "ball", "miasma", "funnel", "weapon", "breathe", "puddle", "sword" };
+			string[] domainSpell = { "arrow", "hand", "bolt", "ball", "miasma", "funnel", "weapon", "breathe", "puddle", "sword", "bit", "flare", "comet", "missile" };
 			ele.tag.AddToArray("rewite");
 			foreach (string word in domainSpell) {
 				if (!ele.tag.Contains(word)) {
