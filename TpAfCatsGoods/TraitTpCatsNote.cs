@@ -78,15 +78,19 @@ public class TraitTpCatsNote : TraitItem
 			EClass.debug._godBuild = false;
 			EClass.debug.godCraft = false;
 			EClass.debug.inviteAnytime = false;
+			EClass.debug.marryAnytime = false;
 			EClass.debug.showExtra = false;
-			EClass.debug.ignoreBuildRule = true;
+			EClass.debug.showFav = false;
+			EClass.debug.ignoreBuildRule = false;
 		} else {
 			EClass.debug.numResource = 10000;
 			EClass.debug.godMode = true;
 			EClass.debug._godBuild = true;
 			EClass.debug.godCraft = true;
 			EClass.debug.inviteAnytime = true;
+			EClass.debug.marryAnytime = true;
 			EClass.debug.showExtra = true;
+			EClass.debug.showFav = true;
 			EClass.debug.ignoreBuildRule = true;
 		}
 	}
