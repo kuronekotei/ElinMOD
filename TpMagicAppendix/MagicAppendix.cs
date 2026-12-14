@@ -30,7 +30,7 @@ namespace TpMagicAppendix
 				Act.TP.Set(Act.CC.pos);
 			}
 
-			int pow = Act.CC.elements.GetOrCreateElement(__instance.source.id).GetPower(Act.CC) * Act.powerMod / 100;
+			int pow = (int)(Act.CC.elements.GetOrCreateElement(__instance.source.id).GetPower(Act.CC) * (long)Act.powerMod / 100L);
 
 
 			switch (__instance.id) {

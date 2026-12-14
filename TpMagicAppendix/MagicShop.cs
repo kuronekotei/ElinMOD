@@ -19,6 +19,9 @@ namespace TpMagicAppendix
 	{
 		[HarmonyPrefix, HarmonyPatch(typeof(Trait), nameof(Trait.OnBarter))]
 		public static void OnBarterPrefix(Trait __instance) {
+			if (__instance.ShopType != ShopType.Magic) {
+				return;
+			}
 			__instance.owner.isRestocking = false;
 
 			if (EClass.world.date.IsExpired(__instance.owner.c_dateStockExpire)) {
