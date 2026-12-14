@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Meta>
+	<title>TpSaveOnDeath</title>
+	<id>tp_save_on_death</id>
+	<author>TP@黒猫亭</author>
+	<loadPriority>100</loadPriority>
+	<description>
+		When you die, you continue and save.
+
+		死んだとき、強制的に這い上がりセーブを行います。
+		設定ファイルもあります
+		- IsCanselLastWord 遺言をキャンセルするか　Def:False
+		- IsContinue 常に這い上がるか　Def:True
+		- IsSave 処理ご復活するか　Def:True
+	</description>
+	<tags></tags>
+	<version>0.23.324</version>
+</Meta>
