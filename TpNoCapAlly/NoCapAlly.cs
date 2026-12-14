@@ -31,7 +31,7 @@ namespace TpNoCapAlly
 			return false;
 		}
 
-		[HarmonyPrefix, HarmonyPatch(typeof(Card), nameof(Card.HasElement), new Type[]{typeof(int),typeof(int)})]
+		[HarmonyPrefix, HarmonyPatch(typeof(Card), nameof(Card.HasElement), new Type[]{typeof(int),typeof(bool)})]
 		public static bool HasElement(Card __instance, ref bool __result, int ele) {
 			if (ele == FEAT.featServant) {
 				__result = false;
